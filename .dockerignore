@@ -1,0 +1,48 @@
+# Ignore node modules (copied via builder)
+node_modules
+npm-debug.log
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+logs
+*.log
+
+# Build output
+.next/cache
+.next/static/cache
+out
+
+# Local env files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Git & editor
+.git
+.gitignore
+.vscode
+.idea
+*.swp
+
+# Docker-related
+# Keep Dockerfile in context for multi-stage
+# Dockerfile*
+.dockerignore
+
+# Test files
+__tests__
+*.spec.js
+*.test.js
+coverage
+
+# Temporary files
+*.tmp
+*.bak
+*.old
