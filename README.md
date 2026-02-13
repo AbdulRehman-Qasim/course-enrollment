@@ -1,6 +1,6 @@
 # Expense Tracker (Next.js + Supabase)
 
-A compact yet polished full-stack app for DevOps pipeline labs. Track daily expenses by category, amount, and date, with visual analytics (charts). Built with Next.js (pages + API routes) and Supabase (Postgres).
+A compact yets polished full-stack app for DevOps pipeline labs. Track daily expenses by category, amount, and date, with visual analytics (charts). Built with Next.js (pages + API routes) and Supabase (Postgres).
 
 - Frontend: Next.js + React, minimal CSS, charts via Chart.js
 - Backend: Next.js API routes using Supabase Service Role key (server-only)
